@@ -340,7 +340,7 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
       <div class="q">RSA와 타원곡선은 “아무도 지름길을 못 찾았다”는 믿음 위에 서 있다</div></div>
     <p class="lead">오늘 쓰는 공개키 암호는 수학적으로 안전이 <b>증명된</b> 게 아니라, 아직 아무도 <b>풀지 못했을 뿐</b>이다. AI가 수학 난제를 연달아 풀자, 그 “아직”이 흔들리기 시작했다.</p>
     <div class="tiles">
-      <div class="tile"><div class="k">NSA가 남긴 곡선</div><div class="v" style="font-size:clamp(26px,3.6vw,36px)">P-384 · P-521</div><div class="d">그 외 타원곡선은 <b>점검 대상</b> · 12.02 권고</div></div>
+      <div class="tile"><div class="k">NSA가 남긴 곡선</div><div class="v" style="font-size:clamp(24px,2.6vw,30px);white-space:nowrap">P-384 · P-521</div><div class="d">그 외 타원곡선은 <b>점검 대상</b> · 12.02 권고</div></div>
       <div class="tile"><div class="k">빅테크 공동성명</div><div class="v">8<small>곳</small></div><div class="d">애플·구글·MS·아마존·오픈AI·앤트로픽·클라우드플레어·오라클</div></div>
       <div class="tile warn"><div class="k">비트코인 장중</div><div class="v">-14<small>%</small></div><div class="d">12.03 · 약 $50,900 · 레버리지 <b>$20억+</b> 청산</div></div>
       <div class="tile"><div class="k">국정원 PQC 목표</div><div class="v">2031<small>년</small></div><div class="d">2035년에서 <b>4년 앞당긴</b> 지침 초안</div></div>
@@ -385,6 +385,36 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
         <li><b>무엇이 발견됐는지 모른다</b><span>NSA도 AI 기업도 세부를 비공개. 고전 공격인지 양자 공격인지조차 추정뿐</span></li>
         <li><b>새 표준은 버틴다</b><span>ML-KEM·ML-DSA는 여전히 권장. 앤트로픽도 “규격 변경 불필요”</span></li>
       </ol></div>
+    </div>
+    <div class="blk">
+      <div class="bh"><h3>P=NP? P=BQP? — 소문과 사실</h3><span class="tag">10월 말 ~ 12.05</span></div>
+      <p class="lead">“AI가 P=NP를 풀었다”, “양자컴퓨터로 할 수 있는 건 일반 컴퓨터로도 된다(P=BQP)”는 이야기가 돌았다. <b>둘 다 증명된 적 없다.</b> 12.05 기준 공개·검증된 증명은 없고, 클레이 연구소도 P vs NP를 미해결로 둔다.</p>
+      <div class="vs">
+        <div class="col in"><div class="lbl">P vs NP</div><h4>검증이 쉬우면 풀기도 쉬운가</h4><ul>
+          <li>같다면 암호 대부분이 원리적으로 무너진다</li>
+          <li>대다수 연구자는 P≠NP로 본다 (애런슨은 96% 확신)</li>
+        </ul></div>
+        <div class="col in"><div class="lbl">P vs BQP</div><h4>양자의 일을 고전이 따라잡나</h4><ul>
+          <li>같다면 양자컴퓨터의 속도 우위가 사라지고, 고전 컴퓨터로 소인수분해도 빨라진다</li>
+          <li>역시 대다수는 다르다(P≠BQP)고 본다. 두 문제는 서로 별개</li>
+        </ul></div>
+      </div>
+      <div class="tw" style="margin-top:16px"><table>
+        <thead><tr><th>시점</th><th>무엇</th><th>상태</th></tr></thead>
+        <tbody>
+          <tr><td class="n">10월 말</td><th>지수 시간 가설(ETH) 반증 주장 <small>OpenAI · 앤트로픽 각각</small></th><td>3-SAT을 지수보다 빠르게. Lean 통과, 외부 검토 중 · P vs NP와는 다른 문제</td></tr>
+          <tr><td class="n">11.03</td><th>“양자 우위는 복잡도 함의가 적다” <small>arXiv 논문</small></th><td>양자 우위 증명은 <b>P=NP여도</b> 성립할 수 있다</td></tr>
+          <tr><td class="n">11.23</td><th>VP≠VNP 증명 공개 <small>OpenAI · 앤트로픽</small></th><td>P vs NP의 대수 버전. 사람 검토 전 · “P vs NP를 해결하지 않는다”</td></tr>
+          <tr><td class="n">11.25</td><th>애런슨 “AI 연구소들이 암호 <b>폭탄</b>을 쥐고 있다”</th><td>“거의 확신”한다면서도 어느 연구소, 어떤 알고리즘인지는 밝히지 않음</td></tr>
+          <tr><td class="n">11.25</td><th>“AI로 P=NP 증명, 4만 5천 쪽” 주장</th><td>11.30까지 증명 미공개</td></tr>
+          <tr><td class="n">11.26~</td><th>“MIT 비공개 워크숍에서 P=BQP 증명 공유” 소문</th><td><b>부인됨</b> — 구글 연구자: “공유된 건 암호 관련 결과, 소문이 왜곡됐다” · OpenAI 마크 첸: “증명하지 않았다”</td></tr>
+        </tbody>
+      </table></div>
+      <div class="cards" style="margin-top:12px">
+        <div class="card"><h4>진짜 있는 흐름: 역양자화<small>DEQUANTIZATION</small></h4><p>양자 알고리즘에서 힌트를 얻어 고전 알고리즘으로 따라잡는 연구. 일부 양자 머신러닝·선형대수 우위는 실제로 사라졌다. 다만 <b>소인수분해(쇼어)</b> 같은 핵심 우위는 그대로다</p></div>
+        <div class="card hot"><h4>걱정의 진짜 모양</h4><p>P=NP 같은 거대한 증명이 아니라, AI가 RSA·타원곡선 하나에 대한 <b>지름길</b>을 찾는 것. 그건 P=NP가 아니어도 일어날 수 있고, NSA 권고가 가리키는 쪽도 이것이다</p></div>
+      </div>
+      <div class="src">출처 · <a href="https://www.datacamp.com/blog/p-vs-np-ai-rumor">DataCamp</a> · <a href="https://applescoop.org/story/p-equals-bqp-rumor-mit-workshop-quantum-computers-explained">AppleScoop</a> · <a href="https://officechai.com/ai/openais-mark-chen-denies-martin-shkrelis-claims-that-openai-has-proved-pbqp/">OfficeChai</a> · <a href="https://aiweekly.co/issues/ai-labs-hold-unpublished-crypto-bombshells-a-top-theorist">AI Weekly</a> · <a href="https://cybernews.com/ai-news/anthropic-openai-encryption/">Cybernews</a> · <a href="https://cellcog.ai/blog/p-equals-np-proof-claim/">CellCog</a> · <a href="https://toknow.ai/posts/openai-anthropic-exponential-time-hypothesis-false-3-sat-lean/">toknow.ai</a> · <a href="https://thequantuminsider.com/2026/10/27/openai-computing-claim-faces-review-raising-questions-about-quantum-advantage/">Quantum Insider</a> · <a href="https://www.nacionale.com/en/articles/what-is-p-vs-np-problem-has-ai-solved-it-vp-vnp-claude-openai-encryption">Nacionale</a> · <a href="https://arxiv.org/abs/2611.05303">arXiv 2611.05303</a> · <a href="https://quantum-journal.org/papers/q-2026-09-01-2198/pdf/">Quantum</a> · <a href="https://weekly.khan.co.kr/article/202611290025001">주간경향</a></div>
     </div>
     <div class="verdict"><div class="lbl">읽는 법</div><p>수학의 특이점은 박수만 받지 않는다. 난제를 푸는 능력은 “아직 아무도 못 풀었다”에 기대던 모든 것을 시험한다. 이번엔 양자컴퓨터보다 AI가 먼저 왔다.</p></div>
     <div class="src">출처 · <a href="https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html">CSO Online</a> · <a href="https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers">VentureBeat</a> · <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html">CNBC</a> · <a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning">Al Jazeera</a> · <a href="https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security">Tenable</a> · <a href="https://www.datacamp.com/blog/anthropic-post-quantum-cryptography-breakthrough">DataCamp</a> · <a href="https://cryptobriefing.com/rsa-896-factored-ai-assistance-public-record/">Crypto Briefing(RSA-896)</a> · <a href="https://startupfortune.com/ai-agents-just-broke-two-rsa-factoring-records-in-sixteen-days/">Startup Fortune</a> · <a href="https://cryptobriefing.com/nsa-encryption-warning-bitcoin/">Crypto Briefing(비트코인)</a> · <a href="https://beincrypto.com/adam-back-nsa-advisory-bitcoin-quantum/">BeInCrypto</a> · <a href="https://m.news.nate.com/view/20261205n00067">네이트(국정원 2031)</a> · <a href="https://m.news.nate.com/view/20261206n01368">네이트(오픈AI·앤트로픽 2027)</a> · <a href="https://www.ddaily.co.kr/page/view/2026120409521287472">디지털데일리</a> · <a href="https://www.encryptionconsulting.com/new-google-research-shows-rsa-2048-could-be-broken-sooner-than-expected/">Encryption Consulting(구글 추정)</a> · <a href="https://www.sciencedaily.com/releases/2026/11/261123231244.htm">ScienceDaily(IBM)</a></div>
