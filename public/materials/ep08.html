@@ -214,6 +214,9 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
 .agenda div b{display:block;margin-top:4px;font-size:16px;font-weight:800;letter-spacing:-.02em}
 .agenda div.now{background:var(--lime-dim);box-shadow:inset 0 3px 0 var(--lime)}
 @media (max-width:760px){.agenda{grid-template-columns:1fr 1fr}}
+.newtag{display:inline-block;vertical-align:middle;margin-left:12px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.12em;padding:4px 9px;background:var(--lime);color:var(--ink);transform:translateY(-4px)}
+.nav a.new{border-color:rgba(200,255,61,.45);color:var(--paper)}
+@media (max-width:760px){.ladder[style]{grid-template-columns:1fr!important}}
 .src{margin-top:10px;font-family:var(--mono);font-size:11.5px;color:var(--faint);letter-spacing:.02em}
 .src a{color:var(--faint);border-bottom-color:var(--line)}
 .src a:hover{color:var(--lime)}
@@ -224,20 +227,24 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
   <div class="wrap">
     <a href="#models"><b>01</b>써봐야 안다</a>
     <a href="#math"><b>02</b>수학의 특이점</a>
-    <a href="#agents"><b>03</b>에이전트 현황</a>
-    <a href="#native"><b>04</b>AI 네이티브</a>
-    <a href="#ax"><b>05</b>국내 AX</a>
-    <a href="#ipo"><b>06</b>앤트로픽 상장</a>
-    <a href="#bubble"><b>07</b>거품론</a>
+    <a href="#crypto" class="new"><b>03</b>흔들리는 암호</a>
+    <a href="#agents"><b>04</b>에이전트 현황</a>
+    <a href="#pickle" class="new"><b>05</b>피클</a>
+    <a href="#mcp" class="new"><b>06</b>MCP의 미래</a>
+    <a href="#agenticweb" class="new"><b>07</b>에이전틱 웹</a>
+    <a href="#native"><b>08</b>AI 네이티브</a>
+    <a href="#ax"><b>09</b>국내 AX</a>
+    <a href="#ipo"><b>10</b>앤트로픽 상장</a>
+    <a href="#bubble"><b>11</b>거품론</a>
   </div>
 </nav>
 
 <header class="cover">
   <div class="wrap">
-    <div class="brand"><a href="/topics/" style="color:inherit;border:0">일단, 브랜딩<span class="ast">*</span></a><span class="ep">EP.08 · 12.03 (목) 21:00</span></div>
+    <div class="brand"><a href="/topics/" style="color:inherit;border:0">일단, 브랜딩<span class="ast">*</span></a><span class="ep">EP.08 · 12.10 (목) 21:00</span></div>
     <h1>AI가 난제를 풀었다는데,<br>아무도 <em>이해 못 하는</em> 답도 답일까?</h1>
     <div class="kw" aria-label="최근 키워드">
-      <span>RIEMANN HYPOTHESIS</span><span>BIG 3 LINEUP</span><span>AGENT ROI</span><span>AX</span><span>ANTHROPIC IPO</span>
+      <span>RIEMANN HYPOTHESIS</span><span>POST-QUANTUM</span><span>PICKLE</span><span>MCP</span><span>AGENTIC WEB</span><span>BIG 3 LINEUP</span><span>AX</span><span>ANTHROPIC IPO</span>
     </div>
     <div class="agenda" aria-label="진행 순서">
       <div class="now"><span>00:00</span><b>최근 AI 동향</b></div>
@@ -245,7 +252,7 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
       <div><span>01:00</span><b>이해 못 하는 답을 믿을 수 있나</b></div>
       <div><span>01:25</span><b>다음 주제 정하기</b></div>
     </div>
-    <div class="meta"><span>범위 <b>2026.11.06 ~ 11.23</b></span><span>진행 <b>수다 · 발표 없음</b></span></div>
+    <div class="meta"><span>범위 <b>2026.11.06 ~ 12.06</b></span><span>업데이트 <b>12.06 · 03 · 05 · 06 · 07 추가</b></span><span>진행 <b>수다 · 발표 없음</b></span></div>
   </div>
 </header>
 
@@ -254,6 +261,14 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
     <div class="lbl">이번 달을 한 줄로</div>
     <p>AI는 <span class="mk">167년 난제</span>를 풀었다는데,<br>기업은 아직 일하는 방식을 못 바꿨다.</p>
     <div class="sub">답은 점점 빨리 나온다. 그 답을 이해하고, 믿고, 일에 붙이는 건 여전히 사람의 몫이다.</div>
+  </div>
+</section>
+
+<section class="slab" aria-label="업데이트" style="background:var(--lime)">
+  <div class="wrap">
+    <div class="lbl" style="color:#3C4A12">업데이트 · 12월 3일 → 10일로 미뤄진 사이</div>
+    <p>에이전트 앱은 <span style="text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px">플랫폼의 문</span>을 두드렸고,<br>AI가 푼 수학은 <span style="text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px">암호의 문</span>을 두드렸다.</p>
+    <div class="sub" style="color:#3C4A12">피클 차단 · MCP 논쟁 · 에이전틱 웹 · NSA의 양자내성암호 경고 — 둘 다 결국 “누구를, 무엇을 믿을 것인가”의 이야기다.</div>
   </div>
 </section>
 
@@ -319,9 +334,96 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
   </div>
 </section>
 
+<section class="part" id="crypto">
+  <div class="wrap">
+    <div class="ph"><div class="n">03</div><div class="t">난제 다음은 암호 — AI가 두드리는 문<span class="newtag">UPDATE</span></div>
+      <div class="q">RSA와 타원곡선은 “아무도 지름길을 못 찾았다”는 믿음 위에 서 있다</div></div>
+    <p class="lead">오늘 쓰는 공개키 암호는 수학적으로 안전이 <b>증명된</b> 게 아니라, 아직 아무도 <b>풀지 못했을 뿐</b>이다. AI가 수학 난제를 연달아 풀자, 그 “아직”이 흔들리기 시작했다.</p>
+    <div class="tiles">
+      <div class="tile"><div class="k">NSA가 남긴 곡선</div><div class="v" style="font-size:clamp(24px,2.6vw,30px);white-space:nowrap">P-384 · P-521</div><div class="d">그 외 타원곡선은 <b>점검 대상</b> · 12.02 권고</div></div>
+      <div class="tile"><div class="k">빅테크 공동성명</div><div class="v">8<small>곳</small></div><div class="d">애플·구글·MS·아마존·오픈AI·앤트로픽·클라우드플레어·오라클</div></div>
+      <div class="tile warn"><div class="k">비트코인 장중</div><div class="v">-14<small>%</small></div><div class="d">12.03 · 약 $50,900 · 레버리지 <b>$20억+</b> 청산</div></div>
+      <div class="tile"><div class="k">국정원 PQC 목표</div><div class="v">2031<small>년</small></div><div class="d">2035년에서 <b>4년 앞당긴</b> 지침 초안</div></div>
+    </div>
+
+    <div class="blk">
+      <div class="bh"><h3>석 달 사이 벌어진 일</h3><span class="tag">2026.09 ~ 12</span></div>
+      <div class="tw"><table>
+        <thead><tr><th>시점</th><th>무엇</th><th>의미</th></tr></thead>
+        <tbody>
+          <tr><td class="n">09.03</td><th>RSA-260 인수분해 <small>Cognition · Devin</small></th><td>862비트 공개 챌린지 수 · AI 에이전트가 붙은 첫 기록</td></tr>
+          <tr><td class="n">09.19</td><th>RSA-896 인수분해 <small>스티븐 와이스 + Claude</small></th><td>270자리. Claude가 CADO-NFS를 GPU로 옮겨 2,048개를 약 10일 조율 · <b>알고리즘은 그대로</b></td></tr>
+          <tr><td class="n">11.12</td><th>RSA-270 인수분해 <small>Cognition</small></th><td>두 달 새 공개 기록이 연달아 깨짐</td></tr>
+          <tr><td class="n">11.30</td><th>앤트로픽 격자 논문 4편 <small>미공개 Claude 연구 모델</small></th><td>양자내성암호의 바탕인 구조화 격자 문제에 <b>새 양자 알고리즘</b>. 실사용 규격(ML-KEM·ML-DSA)엔 영향 없음</td></tr>
+          <tr><td class="n">12.02</td><th>NSA “Immediate Actions to Push Toward Post-Quantum”</th><td>AI 기업들이 알린 발견을 근거로 PQC 전환 가속 · 세부 내용은 비공개</td></tr>
+          <tr><td class="n">12.03</td><th>빅테크 8곳 공동성명 · 비트코인 급락</th><td>“가능한 한 빨리 전환” · 클라우드플레어는 목표를 2029 → <b>2027</b></td></tr>
+          <tr><td class="n">12.04~</td><th>반론과 후속 조치</th><td>비트코인 보안 컨소시엄 “secp256k1 공개 공격 없다” · 오픈AI·앤트로픽 핵심 시스템 PQC <b>2027 상반기</b>로</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <div class="quotes" style="margin-top:24px">
+      <div class="qt"><p>“최근 진전이 기존 암호에 즉각적이고 광범위한 위협이 되지는 않는다.”</p><cite>NSA · CISA · 백악관 공동 성명</cite></div>
+      <div class="qt claim"><p>256비트 곡선(P-256·X25519)이 생각보다 약할 수 있다. 공개된 공격은 아마 양자가 아니라 <b>지금 컴퓨터</b>로 되는 것.</p><cite>암호학자 필리포 발소르다의 해석 · NSA 미확인</cite></div>
+      <div class="qt"><p>“전술적 비상이 아니라 전략적 소집령.”</p><cite>롭 조이스 · 전 NSA 사이버보안 국장</cite></div>
+    </div>
+
+    <div class="blk">
+      <div class="bh"><h3>양자도 마찬가지</h3><span class="tag">Q-DAY</span></div>
+      <div class="cards">
+        <div class="card"><h4>문턱이 낮아졌다<small>GOOGLE · 2025 추정</small></h4><p>RSA-2048 해독에 필요한 큐비트를 <b>2,000만 → 100만 개 미만</b>(약 1주)으로. 6년 새 약 95% 감소</p></div>
+        <div class="card"><h4>오류 정정 큐비트<small>IBM · 시카고대 · 11월 보도</small></h4><p>논리 큐비트 <b>70개</b>로 고전 방식이 못 하는 계산을 약 15분에. 해독엔 아직 멀지만 속도가 붙었다</p></div>
+        <div class="card hot"><h4>AI × 양자<small>앤트로픽 격자 논문</small></h4><p>이번 발견 자체가 <b>AI가 찾은 양자 알고리즘</b>이다. 양자컴퓨터를 기다리는 동안, AI가 양자 공격법을 먼저 설계한다</p></div>
+        <div class="card"><h4>지금 훔쳐 나중에 푼다<small>HARVEST NOW, DECRYPT LATER</small></h4><p>오늘 가로챈 암호문은 내일 풀릴 수 있다. 그래서 <b>“지금” 바꾸라</b>는 권고가 나온다</p></div>
+      </div>
+    </div>
+
+    <div class="blk">
+      <div class="warnbox"><div class="lbl">헷갈리지 말 것</div><ol>
+        <li><b>리만 가설 ≠ RSA 해독</b><span>소수에 관한 증명이지만, 그 자체로 RSA를 깨는 방법을 주지는 않는다</span></li>
+        <li><b>공개된 해독은 없다</b><span>12.05 기준 RSA-2048·secp256k1을 실제로 푼 공개 사례 없음</span></li>
+        <li><b>무엇이 발견됐는지 모른다</b><span>NSA도 AI 기업도 세부를 비공개. 고전 공격인지 양자 공격인지조차 추정뿐</span></li>
+        <li><b>새 표준은 버틴다</b><span>ML-KEM·ML-DSA는 여전히 권장. 앤트로픽도 “규격 변경 불필요”</span></li>
+      </ol></div>
+    </div>
+    <div class="blk">
+      <div class="bh"><h3>P=NP? P=BQP? — 소문과 사실</h3><span class="tag">10월 말 ~ 12.05</span></div>
+      <p class="lead">“AI가 P=NP를 풀었다”, “양자컴퓨터로 할 수 있는 건 일반 컴퓨터로도 된다(P=BQP)”는 이야기가 돌았다. <b>둘 다 증명된 적 없다.</b> 12.05 기준 공개·검증된 증명은 없고, 클레이 연구소도 P vs NP를 미해결로 둔다.</p>
+      <div class="vs">
+        <div class="col in"><div class="lbl">P vs NP</div><h4>검증이 쉬우면 풀기도 쉬운가</h4><ul>
+          <li>같다면 암호 대부분이 원리적으로 무너진다</li>
+          <li>대다수 연구자는 P≠NP로 본다 (애런슨은 96% 확신)</li>
+        </ul></div>
+        <div class="col in"><div class="lbl">P vs BQP</div><h4>양자의 일을 고전이 따라잡나</h4><ul>
+          <li>같다면 양자컴퓨터의 속도 우위가 사라지고, 고전 컴퓨터로 소인수분해도 빨라진다</li>
+          <li>역시 대다수는 다르다(P≠BQP)고 본다. 두 문제는 서로 별개</li>
+        </ul></div>
+      </div>
+      <div class="tw" style="margin-top:16px"><table>
+        <thead><tr><th>시점</th><th>무엇</th><th>상태</th></tr></thead>
+        <tbody>
+          <tr><td class="n">10월 말</td><th>지수 시간 가설(ETH) 반증 주장 <small>OpenAI · 앤트로픽 각각</small></th><td>3-SAT을 지수보다 빠르게. Lean 통과, 외부 검토 중 · P vs NP와는 다른 문제</td></tr>
+          <tr><td class="n">11.03</td><th>“양자 우위는 복잡도 함의가 적다” <small>arXiv 논문</small></th><td>양자 우위 증명은 <b>P=NP여도</b> 성립할 수 있다</td></tr>
+          <tr><td class="n">11.23</td><th>VP≠VNP 증명 공개 <small>OpenAI · 앤트로픽</small></th><td>P vs NP의 대수 버전. 사람 검토 전 · “P vs NP를 해결하지 않는다”</td></tr>
+          <tr><td class="n">11.25</td><th>애런슨 “AI 연구소들이 암호 <b>폭탄</b>을 쥐고 있다”</th><td>“거의 확신”한다면서도 어느 연구소, 어떤 알고리즘인지는 밝히지 않음</td></tr>
+          <tr><td class="n">11.25</td><th>“AI로 P=NP 증명, 4만 5천 쪽” 주장</th><td>11.30까지 증명 미공개</td></tr>
+          <tr><td class="n">11.26~</td><th>“MIT 비공개 워크숍에서 P=BQP 증명 공유” 소문</th><td><b>부인됨</b> — 구글 연구자: “공유된 건 암호 관련 결과, 소문이 왜곡됐다” · OpenAI 마크 첸: “증명하지 않았다”</td></tr>
+        </tbody>
+      </table></div>
+      <div class="cards" style="margin-top:12px">
+        <div class="card"><h4>진짜 있는 흐름: 역양자화<small>DEQUANTIZATION</small></h4><p>양자 알고리즘에서 힌트를 얻어 고전 알고리즘으로 따라잡는 연구. 일부 양자 머신러닝·선형대수 우위는 실제로 사라졌다. 다만 <b>소인수분해(쇼어)</b> 같은 핵심 우위는 그대로다</p></div>
+        <div class="card hot"><h4>걱정의 진짜 모양</h4><p>P=NP 같은 거대한 증명이 아니라, AI가 RSA·타원곡선 하나에 대한 <b>지름길</b>을 찾는 것. 그건 P=NP가 아니어도 일어날 수 있고, NSA 권고가 가리키는 쪽도 이것이다</p></div>
+      </div>
+      <div class="src">출처 · <a href="https://www.datacamp.com/blog/p-vs-np-ai-rumor">DataCamp</a> · <a href="https://applescoop.org/story/p-equals-bqp-rumor-mit-workshop-quantum-computers-explained">AppleScoop</a> · <a href="https://officechai.com/ai/openais-mark-chen-denies-martin-shkrelis-claims-that-openai-has-proved-pbqp/">OfficeChai</a> · <a href="https://aiweekly.co/issues/ai-labs-hold-unpublished-crypto-bombshells-a-top-theorist">AI Weekly</a> · <a href="https://cybernews.com/ai-news/anthropic-openai-encryption/">Cybernews</a> · <a href="https://cellcog.ai/blog/p-equals-np-proof-claim/">CellCog</a> · <a href="https://toknow.ai/posts/openai-anthropic-exponential-time-hypothesis-false-3-sat-lean/">toknow.ai</a> · <a href="https://thequantuminsider.com/2026/10/27/openai-computing-claim-faces-review-raising-questions-about-quantum-advantage/">Quantum Insider</a> · <a href="https://www.nacionale.com/en/articles/what-is-p-vs-np-problem-has-ai-solved-it-vp-vnp-claude-openai-encryption">Nacionale</a> · <a href="https://arxiv.org/abs/2611.05303">arXiv 2611.05303</a> · <a href="https://quantum-journal.org/papers/q-2026-09-01-2198/pdf/">Quantum</a> · <a href="https://weekly.khan.co.kr/article/202611290025001">주간경향</a></div>
+    </div>
+    <div class="verdict"><div class="lbl">읽는 법</div><p>수학의 특이점은 박수만 받지 않는다. 난제를 푸는 능력은 “아직 아무도 못 풀었다”에 기대던 모든 것을 시험한다. 이번엔 양자컴퓨터보다 AI가 먼저 왔다.</p></div>
+    <div class="src">출처 · <a href="https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html">CSO Online</a> · <a href="https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers">VentureBeat</a> · <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html">CNBC</a> · <a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning">Al Jazeera</a> · <a href="https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security">Tenable</a> · <a href="https://www.datacamp.com/blog/anthropic-post-quantum-cryptography-breakthrough">DataCamp</a> · <a href="https://cryptobriefing.com/rsa-896-factored-ai-assistance-public-record/">Crypto Briefing(RSA-896)</a> · <a href="https://startupfortune.com/ai-agents-just-broke-two-rsa-factoring-records-in-sixteen-days/">Startup Fortune</a> · <a href="https://cryptobriefing.com/nsa-encryption-warning-bitcoin/">Crypto Briefing(비트코인)</a> · <a href="https://beincrypto.com/adam-back-nsa-advisory-bitcoin-quantum/">BeInCrypto</a> · <a href="https://m.news.nate.com/view/20261205n00067">네이트(국정원 2031)</a> · <a href="https://m.news.nate.com/view/20261206n01368">네이트(오픈AI·앤트로픽 2027)</a> · <a href="https://www.ddaily.co.kr/page/view/2026120409521287472">디지털데일리</a> · <a href="https://www.encryptionconsulting.com/new-google-research-shows-rsa-2048-could-be-broken-sooner-than-expected/">Encryption Consulting(구글 추정)</a> · <a href="https://www.sciencedaily.com/releases/2026/11/261123231244.htm">ScienceDaily(IBM)</a></div>
+  </div>
+</section>
+
 <section class="part" id="agents">
   <div class="wrap">
-    <div class="ph"><div class="n">03</div><div class="t">에이전트 도입 현황</div>
+    <div class="ph"><div class="n">04</div><div class="t">에이전트 도입 현황</div>
       <div class="q">다들 쓰는데, 성과를 본 곳은 소수</div></div>
     <div class="tiles">
       <div class="tile"><div class="k">에이전트 사용·테스트</div><div class="v">88<small>%</small></div><div class="d">기업 기준 · Zapier</div></div>
@@ -334,9 +436,136 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
   </div>
 </section>
 
+<section class="part" id="pickle">
+  <div class="wrap">
+    <div class="ph"><div class="n">05</div><div class="t">에이전트 앱의 등장 — 피클 돌풍<span class="newtag">UPDATE</span></div>
+      <div class="q">앱을 켜지 않고 “해줘”로 끝난다. 그러자 플랫폼이 문을 잠갔다</div></div>
+    <p class="lead">한국인 창업자들이 실리콘밸리에서 세운 스타트업의 AI 비서. 10월 14일 국내 시범 서비스. 대화로 맡기면 <b>식당·병원에 전화</b>하고, <b>고객센터에 문의</b>하고, 가격을 비교해 <b>장바구니</b>까지 담는다. 결제·예매처럼 중요한 일은 실행 전에 사용자 승인을 받는다.</p>
+    <div class="tiles">
+      <div class="tile"><div class="k">11월 MAU</div><div class="v">57.7<small>만</small></div><div class="d">10월 3.4만 → <b>16.8배</b> · 이용자 순위 22위 → 4위</div></div>
+      <div class="tile"><div class="k">11월 신규 설치</div><div class="v">54.8<small>만</small></div><div class="d">챗GPT·클로드에 이어 <b>3위</b> · 클로드(55.7만)와 거의 같다</div></div>
+      <div class="tile"><div class="k">제미나이 대비</div><div class="v">~4<small>배</small></div><div class="d">제미나이 신규 설치 14.1만</div></div>
+      <div class="tile"><div class="k">1인당 이용시간</div><div class="v">1:50<small>/월</small></div><div class="d">AI 앱 중 5위</div></div>
+    </div>
+    <p class="cap">수치는 아이지에이웍스 모바일인덱스 추정. 12월 초 “이용자 70만 돌파” 보도도 있다.</p>
+
+    <div class="blk">
+      <div class="bh"><h3>문이 하나씩 잠겼다</h3><span class="tag">11.11 ~ 12.04</span></div>
+      <div class="tw"><table>
+        <thead><tr><th>시점</th><th>누가</th><th>무엇을</th></tr></thead>
+        <tbody>
+          <tr><td class="n">11.11</td><th>카카오톡</th><td>대화방을 읽고 대신 답하는 기능을 열었다가 <b>하루 만에 중단</b></td></tr>
+          <tr><td class="n">11월 중순</td><th>코레일</th><td>KTX 승차권 예매 차단</td></tr>
+          <tr><td class="n">11월 말</td><th>이통 3사 · 네이버</th><td>고객센터 <b>대리 상담 거부</b> — 본인 확인이 어렵고 AI의 법적 대리인 지위가 불분명</td></tr>
+          <tr><td class="n">12.02</td><th>네이버</th><td>피클을 통한 <b>네이버 로그인 연동 제한</b></td></tr>
+          <tr><td class="n">12.04</td><th>쿠팡 · 무신사</th><td>쿠팡은 사전 서면 승인 없는 AI 에이전트·봇 접근 금지. 무신사는 로그인·후기 작성 차단</td></tr>
+          <tr><td class="n">12.04</td><th>과기정통부</th><td>오픈AI·구글·피클 등과 간담회. 새 규제보다 <b>에이전트 신원 확인 · 사고 책임</b> 공통 기준을 자율협력으로</td></tr>
+          <tr><td class="n">12.15</td><th>정부 ‘모두의 AI’</th><td>SKT 에이닷올 · 카카오 톡톡박사 · KT 이음큐브 출시 예정. 피클 접근 허용 여부도 검토 대상</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <div class="vs" style="margin-top:24px">
+      <div class="col in"><div class="lbl">플랫폼이 말하는 이유</div><h4>보안과 책임</h4><ul>
+        <li>정말 본인이 위임했는지 확인할 수 없다</li>
+        <li>AI가 잘못 처리하면 책임이 누구에게 있나</li>
+        <li>연결된 이메일·일정을 AI가 기억하고 외부 모델로 보낸다</li>
+      </ul></div>
+      <div class="col out"><div class="lbl">말하지 않는 이유</div><h4>고객 접점</h4><ul>
+        <li>“앱 안 켜고 쇼핑하는 시대” — 앱을 안 열면 광고도, 추천도 없다</li>
+        <li>고객과 만나는 자리를 에이전트가 가져간다</li>
+        <li>피클은 권한 세분화 업데이트와 <b>에이전트 신원 증명</b> 방안으로 대응 중</li>
+      </ul></div>
+    </div>
+    <div class="cards" style="margin-top:12px">
+      <div class="card hot"><h4>판이 커진다</h4><p>오픈AI·메타도 국내 에이전트 시장에 뛰어들었고, 15일엔 정부의 ‘모두의 AI’까지. 해외 빅테크와 정부 서비스 사이에서 스타트업 에이전트는 살아남을까</p></div>
+      <div class="card hot"><h4>03 에이전트 현황과 같은 실</h4><p>기업 안에서는 에이전트가 성과를 못 낸다는데, 소비자 앱에서는 한 달 만에 17배. 차이는 <b>“무엇을 맡길지”가 명확한가</b>다 — 전화, 예약, 장보기</p></div>
+    </div>
+    <div class="verdict"><div class="lbl">읽는 법</div><p>에이전트 앱의 진짜 경쟁 상대는 다른 AI가 아니라 문을 잠그는 플랫폼이다. 기술은 이미 됐고, 이제 남은 건 허락과 책임이다.</p></div>
+    <div class="src">출처 · <a href="https://www.hankyung.com/article/2026120406361">한국경제</a> · <a href="https://www.news1.kr/it-science/internet-platform/6375119">뉴스1</a> · <a href="https://m.news.nate.com/view/20261203n12684">네이트(신규 설치)</a> · <a href="https://zdnet.co.kr/view/?no=20261124161846">ZDNet Korea</a> · <a href="https://www.etnews.com/20261123000346">전자신문</a> · <a href="https://www.hankyung.com/article/202612036904i">한국경제(네이버)</a> · <a href="https://www.ddaily.co.kr/page/view/2026120411371998928">디지털데일리</a> · <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=719260">디지털투데이(쿠팡)</a> · <a href="https://m.news.nate.com/view/20261204n26921">네이트(과기정통부)</a> · <a href="https://weekly.khan.co.kr/article/202612041429001">주간경향</a> · <a href="https://www.m-i.kr/news/articleView.html?idxno=2027426">매일일보</a> · <a href="https://www.sedaily.com/article/20122613">서울경제</a> · <a href="https://biz.heraldcorp.com/article/10959184">헤럴드경제</a> · <a href="https://www.khan.co.kr/article/202612011713001">경향신문(모두의 AI)</a> · <a href="https://news.jkn.co.kr/post/1145504">재경일보</a></div>
+  </div>
+</section>
+
+<section class="part" id="mcp">
+  <div class="wrap">
+    <div class="ph"><div class="n">06</div><div class="t">앱을 직접 조종하면, MCP는 사라질까<span class="newtag">UPDATE</span></div>
+      <div class="q">피클은 MCP 서버를 기다리지 않았다. 사람처럼 로그인하고, 전화하고, 화면을 눌렀다</div></div>
+    <div class="vs">
+      <div class="col in"><div class="lbl">“MCP는 사라진다”</div><h4>필요 없어진 통역사</h4><ul>
+        <li>도구 설명이 일을 시작하기도 전에 컨텍스트를 잡아먹는다 (“컨텍스트 세금”)</li>
+        <li>퍼플렉시티 CTO, 3월 Ask 2026에서 내부적으로 MCP → REST API·CLI 전환 선언</li>
+        <li>코드를 짜고 돌리는 에이전트에겐 CLI + 스킬이면 충분</li>
+        <li>컴퓨터 유즈·브라우저 에이전트는 사람의 화면을 그대로 쓴다 — 서버가 없어도 된다</li>
+      </ul></div>
+      <div class="col out"><div class="lbl">“MCP는 남는다”</div><h4>허락받은 문</h4><ul>
+        <li>피클이 막힌 이유가 곧 MCP의 존재 이유 — <b>누가, 누구 대신, 어떤 권한으로</b></li>
+        <li>화면 조작은 느리고 깨지기 쉽고, 플랫폼이 막으면 끝난다</li>
+        <li>리눅스재단 Agentic AI Foundation으로 이관 (2025.12) — AWS·구글·MS·오픈AI·클라우드플레어 참여</li>
+        <li>웹으로 번진다 — 크롬 <b>WebMCP</b>, 사이트가 에이전트에게 쓸 기능을 직접 공개</li>
+      </ul></div>
+    </div>
+
+    <div class="blk">
+      <div class="bh"><h3>에이전트가 앱에 들어가는 세 가지 길</h3><span class="tag">ACCESS</span></div>
+      <div class="chain">
+        <div class="link"><div class="id">A</div><h4>화면을 흉내낸다</h4><p>컴퓨터 유즈 · 브라우저 자동화 · 전화. <b>어디든 되지만</b> 상대가 모르게 들어간다 → 피클 차단</p></div>
+        <div class="link"><div class="id">B</div><h4>코드로 직접</h4><p>CLI · REST API · 스킬. 개발자에겐 <b>가장 싸고 빠르다</b> → 퍼플렉시티의 선택</p></div>
+        <div class="link"><div class="id">C</div><h4>허락받은 문</h4><p>MCP · WebMCP · 결제 프로토콜. 플랫폼이 <b>열어준 만큼만</b>, 대신 신원·권한·책임이 남는다</p></div>
+      </div>
+      <div class="sum">
+        <div><span>A</span>되지만 막힌다</div>
+        <div><span>B</span>빠르지만 API가 열린 곳만</div>
+        <div class="win"><span>C</span>남의 서비스에 들어가는 공식 경로</div>
+      </div>
+    </div>
+    <div class="tiles" style="margin-top:24px">
+      <div class="tile"><div class="k">MCP SDK 월 다운로드</div><div class="v">9,700<small>만+</small></div><div class="d">1주년(2025.11) 발표 기준</div></div>
+      <div class="tile"><div class="k">활성 MCP 서버</div><div class="v">1<small>만+</small></div><div class="d">이후 집계는 1.7만+</div></div>
+      <div class="tile warn"><div class="k">WebMCP 도입</div><div class="v">2<small>/1,000</small></div><div class="d">방문 상위 1,000개 사이트 중 · 11월 스캔</div></div>
+    </div>
+    <div class="verdict"><div class="lbl">우리의 가설</div><p>MCP는 사라지지 않고 배관이 된다. 화면 조작은 “되는 것”이고 MCP는 “허락받은 것”이다. 피클 사태는 에이전트가 늘수록 허락받은 문이 더 필요하다는 증거다.</p></div>
+    <div class="src">출처 · <a href="https://www.agent-engineering.dev/article/why-perplexity-is-stepping-back-from-the-model-context-protocol-mcp-internally">Agent Engineering(퍼플렉시티)</a> · <a href="https://kansei-link.com/en/insights/mcp-abandonment-claim-verification-2026">Kansei Link(72% 팩트체크)</a> · <a href="https://www.generativelabs.com/insights/mcp-dead-long-live-mcp">Generative Labs</a> · <a href="https://milvus.io/blog/is-mcp-dead-cli-and-skills-for-ai-agents.md">Milvus</a> · <a href="https://glama.ai/blog/2026-11-25-mcp-turned-2">Glama(MCP 2주년)</a> · <a href="https://modelcontextprotocol.info/blog/first-mcp-anniversary/">MCP 1주년</a> · <a href="https://mcpcn.com/en/blog/joins-agentic-ai-foundation/">Agentic AI Foundation</a> · <a href="https://www.infoq.com/news/2026/06/webmcp-web-agent-standard-chrome/">InfoQ(WebMCP)</a> · <a href="https://wpnews.pro/news/webmcp">WPNews</a></div>
+  </div>
+</section>
+
+<section class="part" id="agenticweb">
+  <div class="wrap">
+    <div class="ph"><div class="n">07</div><div class="t">SEO → GEO → 에이전틱 웹<span class="newtag">UPDATE</span></div>
+      <div class="q">웹사이트의 손님이 사람에서 AI로, 이제 대신 일하는 에이전트로</div></div>
+    <div class="ladder" style="grid-template-columns:repeat(3,1fr)">
+      <div class="step"><div class="lv">~2023 · SEO</div><b>찾게 하라</b><span>검색 순위와 클릭. 손님은 사람</span></div>
+      <div class="step"><div class="lv">2024~ · GEO / AEO</div><b>인용되게 하라</b><span>AI 답변 속 출처가 되기. 클릭 없이 끝나는 검색</span></div>
+      <div class="step now"><div class="lv">2026~ · AGENTIC WEB</div><b>맡기게 하라</b><span>에이전트가 읽고, 비교하고, 담고, 결제한다</span><span class="pin">지금 여기</span></div>
+    </div>
+
+    <div class="blk">
+      <div class="bh"><h3>깔리고 있는 길</h3><span class="tag">2026</span></div>
+      <div class="cards">
+        <div class="card hot"><h4>WebMCP<small>GOOGLE · MICROSOFT · CHROME</small></h4><p>사이트가 버튼·폼 대신 <b>에이전트가 부를 수 있는 기능</b>을 공개하는 웹 표준안. I/O 2026 공개, 크롬 시범 운영은 2027년 3월까지 연장. 쇼핑파이는 상점에 기본 적용</p></div>
+        <div class="card"><h4>UCP · Universal Cart<small>GOOGLE · 05.19 발표</small></h4><p>여러 쇼핑몰을 하나의 장바구니로. 검색·제미나이에서 바로 결제, 유튜브·호텔·배달로 확장 중. 결제는 <b>AP2</b>(에이전트 결제)</p></div>
+        <div class="card"><h4>ACP<small>OPENAI · STRIPE</small></h4><p>챗GPT 안에서 사는 에이전틱 커머스 프로토콜. 지역·상점별로 아직 제한적</p></div>
+        <div class="card"><h4>문지기도 생긴다<small>CDN · 플랫폼</small></h4><p>AI 크롤러 기본 차단, HTTP 402로 <b>크롤링 요금</b>을 받는 실험. 쿠팡·네이버 차단은 그 한국판</p></div>
+      </div>
+    </div>
+
+    <div class="tiles" style="margin-top:24px">
+      <div class="tile"><div class="k">에이전트 트래픽 성장</div><div class="v">+7,851<small>%</small></div><div class="d">전년 대비 · 작은 기반에서 · HUMAN Security</div></div>
+      <div class="tile warn"><div class="k">결제까지 간 비율</div><div class="v">3.16<small>%</small></div><div class="d">에이전트는 아직 둘러보기만 · 4월</div></div>
+      <div class="tile"><div class="k">봇 요청 비중</div><div class="v">39.2<small>%</small></div><div class="d">1년 새 28.1%에서 · 클라우드플레어 집계 인용</div></div>
+    </div>
+    <p class="cap">에이전트 트래픽 수치는 측정 업체마다 정의가 달라 방향만 볼 것. 구글은 “AI 검색 최적화도 결국 SEO”라는 입장이다.</p>
+
+    <div class="cards" style="margin-top:12px">
+      <div class="card hot"><h4>브랜딩으로 가져오면</h4><p>SEO는 <b>보이는 브랜드</b>, GEO는 <b>언급되는 브랜드</b>, 에이전틱 웹은 <b>에이전트가 고를 수 있는 브랜드</b>를 요구한다. 상품 정보가 기계가 읽을 수 있는 구조인지, 에이전트가 실행할 수 있는 기능이 열려 있는지가 새 브랜드 경험이 된다</p></div>
+    </div>
+    <div class="verdict"><div class="lbl">읽는 법</div><p>사람을 위한 페이지 → AI가 인용할 문장 → 에이전트가 실행할 기능. 06의 MCP 논쟁이 웹에서는 “WebMCP를 열 것인가, 막을 것인가”로 다시 나타난다.</p></div>
+    <div class="src">출처 · <a href="https://developer.chrome.com/blog/chrome-at-io26">Chrome for Developers</a> · <a href="https://www.infoq.com/news/2026/06/webmcp-web-agent-standard-chrome/">InfoQ</a> · <a href="https://wpnews.pro/news/webmcp">WPNews</a> · <a href="https://blog.google/products-and-platforms/products/shopping/google-shopping-cart/">Google(Universal Cart)</a> · <a href="https://techcrunch.com/2026/05/19/googles-new-universal-cart-wants-to-follow-you-across-the-entire-internet/">TechCrunch</a> · <a href="https://www.emarketer.com/content/google-expands-push-agentic-shopping-with-universal-cart">eMarketer</a> · <a href="https://www.humansecurity.com/wp-content/uploads/HUMAN_Report_2026-State-of-AI-Traffic-and-Cyberthreat-Benchmark.pdf">HUMAN Security</a> · <a href="https://driven-metrics.com/blog/ai-bot-traffic-trends/">Driven Metrics</a> · <a href="https://www.datarize.ai/en/blog/ecommerce-seo-aeo-geo-agentic-commerce-guide">데이터라이즈</a> · <a href="https://blog.lead-gen.team/geo-aeo-seo-comparison-guide">리드젠랩</a></div>
+  </div>
+</section>
+
 <section class="part" id="native">
   <div class="wrap">
-    <div class="ph"><div class="n">04</div><div class="t">AI 네이티브 스타트업</div>
+    <div class="ph"><div class="n">08</div><div class="t">AI 네이티브 스타트업</div>
       <div class="q">적은 인원, 큰 매출</div></div>
     <div class="tiles">
       <div class="tile"><div class="k">1인당 매출</div><div class="v">$40<small>만+</small></div><div class="d">AI 네이티브 스타트업 절반 이상 · AWS</div></div>
@@ -351,7 +580,7 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
 
 <section class="part" id="ax">
   <div class="wrap">
-    <div class="ph"><div class="n">05</div><div class="t">국내 AX 실무 — 도입은 70%, 정착은 12%</div>
+    <div class="ph"><div class="n">09</div><div class="t">국내 AX 실무 — 도입은 70%, 정착은 12%</div>
       <div class="q">잘 된 곳은 AI를 붙인 게 아니라 일을 다시 쪼갰다</div></div>
     <div class="bars" aria-label="국내 AX 단계별 비율">
       <div class="bar"><span class="nm">AI 도입</span><span class="tr"><i style="width:69.5%"></i></span><span class="vl">69.5%</span></div>
@@ -393,7 +622,7 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
 
 <section class="part" id="ipo">
   <div class="wrap">
-    <div class="ph"><div class="n">06</div><div class="t">앤트로픽 상장</div>
+    <div class="ph"><div class="n">10</div><div class="t">앤트로픽 상장</div>
       <div class="q">11월 19일 나스닥 · 티커 “ANT” · 역대 최대 IPO</div></div>
     <div class="tiles">
       <div class="tile"><div class="k">공모가</div><div class="v">$83</div><div class="d">시초가 <b>$111.50</b></div></div>
@@ -409,7 +638,7 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
 
 <section class="part" id="bubble">
   <div class="wrap">
-    <div class="ph"><div class="n">07</div><div class="t">거품론이 숫자로</div>
+    <div class="ph"><div class="n">11</div><div class="t">거품론이 숫자로</div>
       <div class="q">사상 최대 IPO와 반도체 폭락이 같은 주에</div></div>
     <div class="tiles">
       <div class="tile warn"><div class="k">필라델피아 반도체지수</div><div class="v">-11<small>%</small></div><div class="d">11.20 하루 · 8개월 만의 최저</div></div>
@@ -417,7 +646,7 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
       <div class="tile warn"><div class="k">머스크 경고</div><div class="v" style="font-size:clamp(24px,3.4vw,34px)">돈줄 마른다</div><div class="d">“내년 AI 업계 현금 사정 악화”</div></div>
     </div>
     <div class="cards" style="margin-top:12px">
-      <div class="card hot"><h4>EP.07에서 이어지는 실</h4><p>지난 화의 “거품인가, 정리인가”가 숫자로. <b>03 에이전트 현황</b>과 같은 이야기 — 돈은 몰리는데 성과를 증명한 곳은 아직 적다</p></div>
+      <div class="card hot"><h4>EP.07에서 이어지는 실</h4><p>지난 화의 “거품인가, 정리인가”가 숫자로. <b>04 에이전트 현황</b>과 같은 이야기 — 돈은 몰리는데 성과를 증명한 곳은 아직 적다</p></div>
     </div>
     <div class="src">출처 · <a href="https://www.seoul.co.kr/news/international/2026/11/23/20261123500293">서울신문</a> · <a href="https://grafa.com/en/news/united-states/us-semiconductor-stocks-selloff-ai-trade-unwind-november-2026">Grafa</a></div>
 
@@ -425,6 +654,9 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
       <li>아무도 읽을 수 없는 25만 쪽짜리 증명을 “해결”이라 부를 수 있을까? 기계 검증만으로 충분할까?</li>
       <li>우리 일로 가져오면, AI가 만든 결과물을 다 이해하지 못한 채 내놓아도 될까?</li>
       <li>지난 한 달 새 모델을 써보고 새로 할 수 있게 된 것과, 여전히 못 하는 것은?</li>
+      <li>AI가 난제를 푸는 능력이 암호의 “아직 아무도 못 풀었다”를 시험한다. AI가 찾은 약점은 누가 먼저 알아야 하고, 어디까지 공개해야 할까?</li>
+      <li>피클처럼 앱을 직접 조종하는 에이전트가 대세가 되면 MCP는 남을까? 우리가 서비스를 만든다면 에이전트에게 문을 열어줄까, 잠글까?</li>
+      <li>SEO → GEO 다음은 “에이전트가 고를 수 있는 브랜드”. 우리 사이트와 우리가 만들 서비스는 에이전트가 읽고 쓸 수 있나?</li>
       <li>절반이 에이전트를 접는데 1인당 수십억 원을 버는 팀도 있다. 우리 모임에서 “1인 1에이전트”를 해본다면, 각자 뭘 맡길까?</li>
     </ol></div>
   </div>
@@ -441,7 +673,7 @@ footer p{font-size:13.5px;color:var(--faint);max-width:72ch;line-height:1.7}
 <footer>
   <div class="wrap">
     <div class="fl"><a href="/topics/" style="color:inherit;border:0">← 일단, 브랜딩<span class="ast">*</span></a></div>
-    <p>2026년 11월 6일부터 11월 23일까지의 보도를 정리했다. 리만 가설·블랙홀 등 과학 성과는 동료 심사나 공식 인정 전이고, 설문 수치는 대부분 업체 조사로 대상과 정의가 서로 다르다. 기업 사례 수치는 각 회사의 발표다.</p>
+    <p>2026년 11월 6일부터 12월 6일까지의 보도를 정리했다(03·05·06·07은 12월 6일 추가). NSA 권고의 근거가 된 AI 기업들의 발견은 세부가 공개되지 않았고, 피클 이용자 수는 모바일인덱스 추정치, 에이전트 트래픽 수치는 측정 업체마다 정의가 다르다. 리만 가설·블랙홀 등 과학 성과는 동료 심사나 공식 인정 전이고, 설문 수치는 대부분 업체 조사로 대상과 정의가 서로 다르다. 기업 사례 수치는 각 회사의 발표다.</p>
   </div>
 </footer>
 </body>
